@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Fairy eye">
+  <defs>
+    <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4053f0"/><stop offset=".55" stop-color="#3045dc"/><stop offset="1" stop-color="#3d50c8"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#4d6bff" stop-opacity=".45"/><stop offset="1" stop-color="#4d6bff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#4d6bff" stop-opacity="0"/><stop offset=".5" stop-color="#7ea2ff"/><stop offset="1" stop-color="#4d6bff" stop-opacity="0"/></linearGradient>
+    <clipPath id="discClip"><circle cx="440" cy="120" r="68"/></clipPath>
+  </defs>
+  <circle cx="440" cy="120" r="112" fill="url(#glow)"/>
+  <rect x="40" y="119" width="800" height="2" fill="url(#line)" opacity=".7"/>
+  <g fill="none" stroke="#5b7cff">
+    <circle cx="440" cy="120" r="78" stroke-width="1.5" opacity=".5"><animate attributeName="r" values="74;92" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;0" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="440" cy="120" r="78" stroke-width="1.5" opacity=".5"><animate attributeName="r" values="74;92" dur="4s" begin="1.33s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;0" dur="4s" begin="1.33s" repeatCount="indefinite"/></circle>
+    <circle cx="440" cy="120" r="78" stroke-width="1.5" opacity=".5"><animate attributeName="r" values="74;92" dur="4s" begin="2.66s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;0" dur="4s" begin="2.66s" repeatCount="indefinite"/></circle>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="scale" values="1;1.025;1" dur="1.44s" repeatCount="indefinite" additive="sum"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-11 -3;0 0" dur="1.44s" repeatCount="indefinite" additive="sum"/>
+    <circle cx="440" cy="120" r="68" fill="url(#disc)"/>
+    <g fill="#2b3388">
+      <animateTransform attributeName="transform" type="rotate" from="0 440 120" to="360 440 120" dur="15s" repeatCount="indefinite"/>
+      <path d="M440 44 q7 16 2 30 q-9-12-2-30Z"/>
+      <path d="M440 44 q7 16 2 30 q-9-12-2-30Z" transform="rotate(90 440 120)"/>
+      <path d="M440 44 q7 16 2 30 q-9-12-2-30Z" transform="rotate(180 440 120)"/>
+      <path d="M440 44 q7 16 2 30 q-9-12-2-30Z" transform="rotate(270 440 120)"/>
+    </g>
+    <g transform="translate(440 120) scale(.9) translate(-440 -120)">
+      <circle cx="440" cy="120" r="48" fill="#eef0f5"/>
+      <circle cx="440" cy="120" r="33" fill="#9daee0"/>
+      <circle cx="440" cy="120" r="24.15" fill="#ffffff"/>
+      <circle cx="440" cy="120" r="23.5" fill="#317bcf"/>
+      <circle cx="440" cy="120" r="16" fill="#3b3d8a"/>
+      <circle cx="458" cy="140.5" r="11" fill="#ffffff" opacity=".92"/>
+    </g>
+    <g clip-path="url(#discClip)" fill="#bfe0ff">
+      <rect x="372" y="86" width="136" height="3" opacity="0"><animate attributeName="opacity" values="0;0;.85;0;0" keyTimes="0;.86;.88;.9;1" dur="3.7s" repeatCount="indefinite"/><animate attributeName="x" values="372;386;360;372" keyTimes="0;.87;.89;1" dur="3.7s" repeatCount="indefinite"/></rect>
+      <rect x="392" y="138" width="70" height="5" opacity="0"><animate attributeName="opacity" values="0;0;.7;0;0" keyTimes="0;.9;.92;.94;1" dur="4.6s" repeatCount="indefinite"/></rect>
+      <rect x="372" y="60" width="136" height="1.6" opacity=".28"><animate attributeName="y" values="56;184;56" dur="5.2s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+  <text x="440" y="226" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" letter-spacing="4" fill="#7ea2ff">F A I R Y</text>
+</svg>
