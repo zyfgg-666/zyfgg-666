@@ -42,6 +42,12 @@
 ### 活跃度
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D contribution city" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake.svg" width="100%" />
