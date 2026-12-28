@@ -8,6 +8,10 @@
   <sub>AI 交互工具 · 桌面宠物 · 互动小世界 —— 先做出来，再慢慢打磨到顺手。</sub>
 </p>
 
+<p align="center">
+  <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-eye.svg" alt="Fairy" width="640" /></a>
+</p>
+
 ### 正在折腾
 
 - 🤖 **AI 助手与 Agent 工作流** — 让 AI 不只是聊天，而是真的能动手干活
@@ -23,6 +27,11 @@
 | [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
 | [newbee-mall-android](https://github.com/zyfgg-666/newbee-mall-android) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
 | [huaci-translate](https://github.com/zyfgg-666/huaci-translate) | 划词翻译浏览器扩展 — 四引擎翻译、截图 OCR、双语阅读、生词笔记与闪卡复习 |
+
+<p align="center">
+  <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-demo.gif" alt="Fairy 桌宠演示" width="49%" /></a>
+  <a href="https://github.com/zyfgg-666/dsh-whale-live"><img src="./assets/whale-demo.gif" alt="鲸鱼弹幕演示" width="49%" /></a>
+</p>
 
 ### 工具箱
 
