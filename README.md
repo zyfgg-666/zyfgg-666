@@ -19,8 +19,8 @@
 | 项目 | 是什么 |
 |---|---|
 | [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
-| [androidshixunnewbee](https://github.com/zyfgg-666/androidshixunnewbee) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
-| [git](https://github.com/zyfgg-666/git) | 一个浏览器扩展实验 — content script、popup 与页面样式注入 |
+| [newbee-mall-android](https://github.com/zyfgg-666/newbee-mall-android) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
+| [huaci-translate](https://github.com/zyfgg-666/huaci-translate) | 划词翻译浏览器扩展 — 四引擎翻译、截图 OCR、双语阅读、生词笔记与闪卡复习 |
 
 ### 工具箱
 
