@@ -1,16 +1,45 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="圭土土 — zyfgg-666" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-<!--
-**zyfgg-666/zyfgg-666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <sub>AI 交互工具 · 桌面宠物 · 互动小世界 —— 先做出来，再慢慢打磨到顺手。</sub>
+</p>
 
-Here are some ideas to get you started:
+### 正在折腾
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 **AI 助手与 Agent 工作流** — 让 AI 不只是聊天，而是真的能动手干活
+- 🐾 **桌面宠物与互动空间** — 有性格、会回应、能陪伴的小家伙们
+- 🎮 **小游戏与可视化** — 体素世界、过山车、无限画布，想到就做成能玩的
+
+### 作品
+
+| 项目 | 是什么 |
+|---|---|
+| [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
+| [androidshixunnewbee](https://github.com/zyfgg-666/androidshixunnewbee) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
+| [git](https://github.com/zyfgg-666/git) | 一个浏览器扩展实验 — content script、popup 与页面样式注入 |
+
+### 工具箱
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,java,html,css,git,github&theme=dark" alt="JavaScript, Python, Java, HTML, CSS, Git, GitHub" />
+</p>
+
+### 活跃度
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/zyfgg-666/zyfgg-666/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=zyfgg-666&theme=dark&hide_border=true&background=00000000" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><sub>把想法做成能玩、能用、能住进去的东西。</sub></p>
