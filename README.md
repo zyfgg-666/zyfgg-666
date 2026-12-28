@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-eye.svg" alt="Fairy" width="640" /></a>
+  <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-youkai.svg" alt="Fairy & Youkai" width="760" /></a>
 </p>
 
 ### 正在折腾
