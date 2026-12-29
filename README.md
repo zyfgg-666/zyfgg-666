@@ -23,14 +23,14 @@
 | 项目 | 是什么 |
 |---|---|
 | [fairy-desktop-pet](https://github.com/zyfgg-666/fairy-desktop-pet) | 《绝区零》Fairy / Youkai 桌宠 — 眼徽本体、克隆语音、唤醒对话、闲置吵架，Windows / Android / 网页三端 · [下载 v1.10.1](https://github.com/zyfgg-666/fairy-desktop-pet/releases/tag/v1.10.1) |
-| [dsh-whale-live](https://github.com/zyfgg-666/dsh-whale-live) | 鲸鱼弹幕直播间 v0.2.2 — DeepSeek Harness 插件，Agent 的运行过程变成蓝鲸主持的飘屏弹幕 |
+| [dsh-whale-danmaku](https://github.com/zyfgg-666/dsh-whale-danmaku) | 鲸鱼弹幕直播间 v0.2.3 — DeepSeek Harness 插件，Agent 的运行过程变成蓝鲸主持的飘屏弹幕 |
 | [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
 | [newbee-mall-android](https://github.com/zyfgg-666/newbee-mall-android) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
 | [huaci-translate](https://github.com/zyfgg-666/huaci-translate) | 划词翻译浏览器扩展 — 四引擎翻译、截图 OCR、双语阅读、生词笔记与闪卡复习 |
 
 <p align="center">
   <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-demo.gif" alt="Fairy 桌宠演示" width="49%" /></a>
-  <a href="https://github.com/zyfgg-666/dsh-whale-live"><img src="./assets/whale-demo.gif" alt="鲸鱼弹幕演示" width="49%" /></a>
+  <a href="https://github.com/zyfgg-666/dsh-whale-danmaku"><img src="./assets/whale-demo.gif" alt="鲸鱼弹幕演示" width="49%" /></a>
 </p>
 
 ### 工具箱
