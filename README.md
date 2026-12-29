@@ -26,13 +26,13 @@
 
 | 项目 | 是什么 |
 |---|---|
-| [fairy-desktop-pet](https://github.com/zyfgg-666/fairy-desktop-pet) | 《绝区零》Fairy / Youkai 桌宠 — 眼徽本体、克隆语音、唤醒对话、闲置吵架，Windows / Android / 网页三端 · [下载 v1.10.1](https://github.com/zyfgg-666/fairy-desktop-pet/releases/tag/v1.10.1) |
-| [dsh-whale-danmaku](https://github.com/zyfgg-666/dsh-whale-danmaku) | 鲸鱼弹幕直播间 v0.2.3 — DeepSeek Harness 插件，Agent 的运行过程变成蓝鲸主持的飘屏弹幕 |
-| [dsh-author-desk](https://github.com/zyfgg-666/dsh-author-desk) | 项目作者数据台 — DeepSeek Harness 插件，GitHub Star / issue / Release、npm 下载、投稿 PR 状态、可选图表与循环贡献小蛇，一个面板看完所有项目 |
-| <img src="https://raw.githubusercontent.com/zyfgg-666/dsh-skin-wanzhou/main/icon.png" width="18" alt="" /> [dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) | 挽昼皮肤 v0.8.3 — DeepSeek Harness 插件，《绝区零》挽昼主题：静态/动态/自定义壁纸、街头风组件、警示带 DIY、挂牌立绘、拉挂坠 wink 显示本轮花费与余额 |
-| [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
-| [newbee-mall-android](https://github.com/zyfgg-666/newbee-mall-android) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
-| [huaci-translate](https://github.com/zyfgg-666/huaci-translate) | 划词翻译浏览器扩展 — 四引擎翻译、截图 OCR、双语阅读、生词笔记与闪卡复习 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/fairy-desktop-pet/main/windows/assets/icon.png" width="28" height="28" align="absmiddle" alt="fairy-desktop-pet icon" /> [fairy-desktop-pet](https://github.com/zyfgg-666/fairy-desktop-pet) | 《绝区零》Fairy / Youkai 桌宠 — 眼徽本体、克隆语音、唤醒对话、闲置吵架，Windows / Android / 网页三端 · [下载 v1.10.1](https://github.com/zyfgg-666/fairy-desktop-pet/releases/tag/v1.10.1) |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/dsh-whale-danmaku/main/icon.png" width="28" height="28" align="absmiddle" alt="dsh-whale-danmaku icon" /> [dsh-whale-danmaku](https://github.com/zyfgg-666/dsh-whale-danmaku) | 鲸鱼弹幕直播间 v0.2.3 — DeepSeek Harness 插件，Agent 的运行过程变成蓝鲸主持的飘屏弹幕 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/dsh-author-desk/main/assets/icon.png" width="28" height="28" align="absmiddle" alt="dsh-author-desk icon" /> [dsh-author-desk](https://github.com/zyfgg-666/dsh-author-desk) | 项目作者数据台 — DeepSeek Harness 插件，GitHub Star / issue / Release、npm 下载、投稿 PR 状态、可选图表与循环贡献小蛇，一个面板看完所有项目 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/dsh-skin-wanzhou/main/icon.png" width="28" height="28" align="absmiddle" alt="dsh-skin-wanzhou icon" /> [dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) | 挽昼皮肤 v0.8.3 — DeepSeek Harness 插件，《绝区零》挽昼主题：静态/动态/自定义壁纸、街头风组件、警示带 DIY、挂牌立绘、拉挂坠 wink 显示本轮花费与余额 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/KuroCat-Workshop/main/assets/favicon-192.png" width="28" height="28" align="absmiddle" alt="KuroCat-Workshop icon" /> [KuroCat-Workshop](https://github.com/zyfgg-666/KuroCat-Workshop) | KuroCat 桌宠的 2.5D 皮肤工坊与社区广场，设计并分享猫咪皮肤、贴纸配饰与键盘 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/newbee-mall-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="28" height="28" align="absmiddle" alt="newbee-mall-android icon" /> [newbee-mall-android](https://github.com/zyfgg-666/newbee-mall-android) | Android 购物应用实训项目 — 商品分类、购物车、支付接口与网络通信 |
+| <img src="https://raw.githubusercontent.com/zyfgg-666/huaci-translate/main/icons/icon128.png" width="28" height="28" align="absmiddle" alt="huaci-translate icon" /> [huaci-translate](https://github.com/zyfgg-666/huaci-translate) | 划词翻译浏览器扩展 — 四引擎翻译、截图 OCR、双语阅读、生词笔记与闪卡复习 |
 
 <p align="center">
   <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-demo.gif" alt="Fairy 桌宠演示" width="49%" /></a>
