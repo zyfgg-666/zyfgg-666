@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/xiaohei-wander.gif" alt="小黑随意走动" width="100%" />
+</p>
+
+<p align="center">
   <a href="https://github.com/zyfgg-666/fairy-desktop-pet"><img src="./assets/fairy-youkai.svg" alt="Fairy & Youkai" width="760" /></a>
 </p>
 
